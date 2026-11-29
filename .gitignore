@@ -1,21 +1,30 @@
+﻿# ==============================
+# Existing project‑wide ignores
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
 dist/
-build/
-.cache/
-.env*
-.vite/
-vite.config.*.timestamp-*
 *.tsbuildinfo
-*-debug.log*
-logs/
+.vite/
+.vite/deps/
+backend/dist/
+backend/*.tsbuildinfo
 *.log
-.claude-replay.*
-.tmp-*
-/.figma/design-context/
+*.tmp
+*.swp
+.vscode/
+.DS_Store
+Thumbs.db
 
-# Platform-managed agentplat state, not project source. In the
-# client-initiated single-repo workspace layout (make's `Path: "."` spec) the
-# repo root IS the workspace root, so these land inside this repo rather than
-# beside it.
-/.plugins/
-/.opencode-skills/
+# ==============================
+# Dashboard‑specific ignores (adjust if you keep any of these)
+src/dashboard/node_modules/
+src/dashboard/dist/
+src/dashboard/.vite/
+src/dashboard/*.log
+src/dashboard/*.tmp
